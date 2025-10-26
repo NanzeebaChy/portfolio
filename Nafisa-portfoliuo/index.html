@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nafisa Nanzeeba — Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050e2f;
+      --card: #0a1a45;
+      --accent: #3ea0ff;
+      --text: #e8f0ff;
+      --muted: #a2b8e1;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #050e2f 0%, #071a4a 100%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 50px;
+      animation: fadeIn 1.2s ease forwards;
+    }
+    .logo {
+      font-size: 28px; font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: var(--accent); }
+
+    .hero {
+      display: flex; flex-wrap: wrap; align-items: center;
+      gap: 40px; margin-bottom: 60px;
+    }
+    .hero-img {
+      flex: 1 1 300px; height: 320px; border-radius: var(--radius);
+      background: linear-gradient(145deg, #071b42, #0c2a63);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      animation: slideUp 1.4s ease forwards;
+      overflow: hidden;
+    }
+
+    .hero-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: var(--radius);
+    }
+
+    .hero-text {
+      flex: 2 1 400px;
+      animation: fadeIn 1.5s ease forwards;
+    }
+    .hero-text h1 {
+      font-size: 36px; color: var(--accent); margin-bottom: 10px;
+    }
+    .hero-text p {
+      font-size: 16px; color: var(--muted); max-width: 600px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 20px;
+      transition: all 0.3s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(62,160,255,0.4);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(62,160,255,0.6);
+    }
+
+    section {
+      margin-bottom: 60px;
+      opacity: 0; transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    section.visible { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      font-size: 26px; margin-bottom: 16px;
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .skill, .project {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .skill:hover, .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 22px rgba(62,160,255,0.3);
+    }
+    .skill h3, .project h3 { color: var(--accent); margin-bottom: 10px; }
+    .project p { color: var(--muted); font-size: 14px; }
+
+    footer {
+      text-align: center; color: var(--muted);
+      font-size: 14px; margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Nafisa Nanzeeba</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="about">
+      <div class="hero-img">
+        <img src="img/nafisa.jpeg" alt="">
+      </div>
+      <div class="hero-text">
+        <h1>Creative Web Developer & Tech Enthusiast</h1>
+        <p>I’m Nafisa Nanzeeba — passionate about crafting elegant, responsive, and accessible web experiences that merge technology with creativity. Focused on building fast, user-friendly designs with clean code and smooth functionality.</p>
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+      </div>
+    </section>
+
+    <!-- 🌟 About Me Section -->
+    <section id="about-me">
+      <h2>About Me</h2>
+      <p style="color: var(--muted); max-width: 800px;">
+        Hello! I’m <strong>Nafisa Nanzeeba</strong>, a web developer with a deep love for design and technology. 
+        I enjoy transforming ideas into interactive digital experiences that are visually appealing, fast, and meaningful. 
+        My goal is to bridge creativity and logic — developing interfaces that not only look stunning but also function flawlessly.
+      </p>
+      <p style="color: var(--muted); max-width: 800px; margin-top: 10px;">
+        Beyond coding, I’m constantly exploring new technologies, learning about modern web trends, and improving my craft. 
+        Whether it’s a sleek portfolio, a dynamic web app, or a structured network project, I put my heart into every detail to ensure an elegant and professional outcome.
+      </p>
+    </section>
+    <!-- End About Me Section -->
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><h3>HTML</h3><p>Semantic, accessible, and SEO-friendly structure.</p></div>
+        <div class="skill"><h3>CSS</h3><p>Modern layouts using Flexbox, Grid, and animations.</p></div>
+        <div class="skill"><h3>JavaScript</h3><p>Dynamic behavior, DOM handling, and ES6 logic.</p></div>
+        <div class="skill"><h3>Networking</h3><p>VLANs, DHCP, and secure server configurations.</p></div>
+        <div class="skill"><h3>Node.js</h3><p>Basic backend and RESTful API setup.</p></div>
+        <div class="skill"><h3>Responsive Design</h3><p>Optimized for all screen sizes with accessibility.</p></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Hotel Management Network</h3>
+          <p>Designed a network system with VLANs for guest/staff networks, DHCP configuration, and secured server resources. Created detailed topology and deployment documentation.</p>
+        </div>
+        <div class="project">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive single-page website showcasing my skills, projects, and contact info. Built using HTML, CSS, and minimal JS for elegant performance.</p>
+        </div>
+        <div class="project">
+          <h3>File Sharing Server</h3>
+          <p>Configured a Linux-based file sharing server with user permission control and automated backups using shell scripting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Let’s connect and build something remarkable together.</p>
+      <p>Email: <a href="mailto:nafisa.n@example.com" style="color:var(--accent);text-decoration:none">nafisa.n@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/nafisa-nn" target="_blank" style="color:var(--accent);text-decoration:none">github.com/nafisa-nn</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/nafisa-nn" target="_blank" style="color:var(--accent);text-decoration:none">linkedin.com/in/nafisa-nn</a></p>
+    </section>
+
+    <footer>
+      <p>© 2025 Nafisa Nanzeeba | Designed with care and code 💙</p>
+    </footer>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll('section');
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if(top < trigger) sec.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>
